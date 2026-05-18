@@ -1,0 +1,20 @@
+# 编译输出
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+
+# VS 缓存文件
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# 其他
+*.log
+*.tmp
